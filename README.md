@@ -39,7 +39,8 @@ with help for Windows, macOS and Linux. Tick them off there.
 
 That's all you need. Everything else is explained as you go, in the story.
 
-<img width="1691" height="1272" alt="Template repository settings" src="https://github.com/user-attachments/assets/b702ca5c-5042-432e-bb6e-8adb48f55807" />
+<img src=".github/readme/use-this-template.png" width="800" alt="The template's page on GitHub, with the Use this template button circled">
+
 *Creating your copy from the template*
 
 ## Where things are
@@ -89,7 +90,7 @@ git clone -c core.sshCommand="ssh -i ~/.ssh/gitquest_ed25519 -o IdentitiesOnly=y
 Inside the new folder, `git remote -v` should show **your** repository. If it
 shows the template, clone your copy instead.
 
-<img width="1690" height="1256" alt="Clone options" src="https://github.com/user-attachments/assets/ec8e6d12-9030-484a-8404-190ba0fee64d" />
+<img src=".github/readme/code-ssh.png" width="800" alt="The Code menu on a copy of the template, with SSH selected and its address ready to copy">
 
 </details>
 
